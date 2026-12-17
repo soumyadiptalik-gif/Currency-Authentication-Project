@@ -1,0 +1,5 @@
+Image,Label,Category
+dataset/genuine\2000__54.jpg,1,Genuine
+dataset/genuine\500__72.jpg,1,Genuine
+dataset/counterfeit\2000_s4.jpg,0,Counterfeit
+dataset/counterfeit\500_s1.jpg,0,Counterfeit
